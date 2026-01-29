@@ -1,70 +1,26 @@
-# Getting Started with Create React App
+# React Quiz App (about the project)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+In this application, we developed one small quiz, basically to understand the concept of useReducer hook and also used json-server to consume the fake api, all questions are coming from questions.json
 
-## Available Scripts
+1. each time one question will display with 4 options
+2. you need to select one option if it is correct then color will be change as blue background, and you will get score 10 points.
+3. and then next button will display to go to for next question.
+4. in the end when you are on last question then after choosing that , you will see a finish button.
+5. after clicking on finish button , you will see how much score you did on the basis of correct and wrong answers.
+6. and also we have one timer in which we configured 30 seconds for each question , once timer completed then quiz will automatically finished.
 
-In the project directory, you can run:
+## how you will run this app
 
-### `npm start`
+1. run npm install
+2. run npm start (http://localhost:3000)
+3. npm run server (to make json server running) (http://localhost:8000/questions)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Note: if anything is running on the above ports so you can explicitly mention to run on different port like: npm start --PORT={portNumber}
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Concept Covered:
 
-### `npm test`
+1. I implemented useReducer hook in this how we can define reducer function and handle different type of actions there.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+2. when we have complex state or states related to each other we should use useReducer hook.
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+3. also developer timer using setInterval in useEffect hook and how cleanup function matter in this case , suppose if you did not provide clean up method then in that case you interval always running in background.
