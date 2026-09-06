@@ -1,4 +1,4 @@
-# React Quiz App (about the project)
+# Quiz-Flow (about the project)
 
 In this application, we developed one small quiz, basically to understand the concept of useReducer hook and also used json-server to consume the fake api, all questions are coming from questions.json
 
